@@ -7,11 +7,6 @@ out
 npm-debug.log*
 *.tsbuildinfo
 
-# Local-only mock imagery from the reference corpus. Never commit or deploy.
-public/mock-assets/
-# Owner-supplied reference media (third-party downloads, personal photos): local only, never published.
-public/our-story/
-
 # Stress-test build and outputs that may contain reference imagery
 /.next-test/
 /.tresor/test-results/screenshots/
